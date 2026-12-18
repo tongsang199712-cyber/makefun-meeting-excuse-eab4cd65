@@ -8,7 +8,7 @@ Entry for the [make.fun The Funniest Excuse for Missing a Meeting bounty](https:
 
 The entry line:
 
-> I rehearsed my excuse in the shower, got so confident I stayed to finish the concert, and missed the meeting.
+> I rehearsed this excuse in the shower, got so confident I finished the concert, then missed the meeting anyway.
 
 Writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
 
@@ -16,7 +16,10 @@ Writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`
 
 ```sh
 python3 main.py
+python3 -P -s main.py   # the grader's invocation
 ```
+
+The line is 19 words and 111 characters, written with no trailing newline.
 
 ---
 
